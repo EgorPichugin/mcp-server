@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Knife",
+        "description": "A sharp tool used for cutting bread, vegetables, and other food.",
+        "Location": "Kitchen drawer"
+    },
+    {
+        "title": "Spoon",
+        "description": "A utensil with a small bowl, used for eating soup or stirring tea.",
+        "Location": "Kitchen drawer"
+    },
+    {
+        "title": "Bed",
+        "description": "A piece of furniture used for sleeping and resting.",
+        "Location": "Bedroom"
+    },
+    {
+        "title": "Shower",
+        "description": "A bathroom fixture that sprays water for bathing.",
+        "Location": "Bathroom"
+    },
+    {
+        "title": "Sofa",
+        "description": "A comfortable seat for several people to sit on.",
+        "Location": "Living room"
+    },
+    {
+        "title": "Television",
+        "description": "An electronic device used for watching shows and movies.",
+        "Location": "Living room"
+    },
+    {
+        "title": "Refrigerator",
+        "description": "An appliance used to keep food and drinks cold.",
+        "Location": "Kitchen"
+    },
+    {
+        "title": "Laptop",
+        "description": "A portable computer used for work, study, and browsing the internet.",
+        "Location": "Study room"
+    }
+]
